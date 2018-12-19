@@ -10,7 +10,7 @@ This screenshot shows the function used to load database information into the st
 ![](http://i1244.photobucket.com/albums/gg576/sacullezzar/Screen%20Shot%202018-12-19%20at%2011.50.11_zpspzshouzg.png)
 
 ![](http://i1244.photobucket.com/albums/gg576/sacullezzar/Screen%20Shot%202018-12-19%20at%2011.51.52_zpsvjt8goqd.png)
-This is the conditional which requires both the 'showModal' (also stored in the state for the map component), and the 'InfoBox' itself to be true.  'showModal' is toggled between true and false using the `handleTogglemodal` (shown below) function which is called within `toggleRideInfo`)
+This is the conditional which requires both the 'showModal' (also stored in the state for the map component), and the 'InfoBox' itself to be true.  'showModal' is toggled between true and false using the `handleTogglemodal` function (shown below) which is called within `toggleRideInfo`)
 
 ![](https://i1244.photobucket.com/albums/gg576/sacullezzar/Screen%20Shot%202018-12-19%20at%2012.19.14_zpsiiq4jkue.png)
 
